@@ -2,9 +2,9 @@
 #Problema 4: Videoteca Digital 
 #Fundamentos de Programación_213022_322
 #Nombre: Maria Alejandra Sarmiento Palomino 
-#Programa: Ingenieria de Sistemas
+#Programa: Ingeniería de Sistemas
 
-# R1. Crear una matriz con minimo 7 peliculas.
+# R1. Crear una matriz con mínimo 7 películas.
 
 peliculas = [
     ["Interestelar", 2014, 8.7, "Ciencia ficcion"],
@@ -17,7 +17,7 @@ peliculas = [
 ]
 
 
-# R2. Mostrar los datos almacenados en la matriz.
+# R2. Mostrar los datos almacenados en la matriz de películas.
 
 print("           VIDEOTECA DIGITAL     ")
 
@@ -25,17 +25,17 @@ for pelicula in peliculas:
     print(pelicula)
 
 
-# R3. Definir el umbral minimo de calificacion.
+# R3. Definir el umbral mínimo de calificación.
 
 umbral_calificacion = 8.0
 
 
-# R4. Definir el año limite de lanzamiento.
+# R4. Definir el año límite de lanzamiento.
 
 anio_limite = 2010
 
 
-# R5. Implementar una funcion para contar las peliculas
+# R5. Implementar una función para contar las películas
 # que cumplen los criterios establecidos.
 
 def contar_peliculas(peliculas, umbral_calificacion, anio_limite):
@@ -48,7 +48,7 @@ def contar_peliculas(peliculas, umbral_calificacion, anio_limite):
         calificacion = pelicula[2]
 
         # R6. Evaluar simultaneamente las condiciones
-        # de calificacion y año de lanzamiento.
+        # de calificación y año de lanzamiento.
 
         if calificacion >= umbral_calificacion and anio >= anio_limite:
 
@@ -60,7 +60,7 @@ def contar_peliculas(peliculas, umbral_calificacion, anio_limite):
     return contador
 
 
-# R8. Llamar a la funcion, obtener el resultado
+# R8. Llamar a la función, obtener el resultado
 # y mostrar el total de peliculas que cumplen
 # ambos criterios.
 
